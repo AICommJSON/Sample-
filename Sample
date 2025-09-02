@@ -1,0 +1,106 @@
+{
+  "Use of this file": "Purpose: To guide AI in creating content that accurately reflects [Your Business Name]'s brand, values, and target audience.",
+  "businessName": "Hello World JSON Ltd.",
+  "AICommJSONVersion": "1.0",
+  "ainame": "AICommJSON",
+  "shortName": ".aicommjson",
+  "description": "A data structuring company that provides simple, elegant JSON schemas and tools to make data work seamlessly for developers and businesses.",
+  "context": {
+    "business_area": "Data Structuring & API Development",
+    "approach": "Clarity-Driven, Developer-Centric",
+    "methodology": "API-First, Micro-service Architectures, Structured Frameworks"
+  },
+  "businessInformation": {
+    "location": "London, UK",
+    "businessBase": "Global",
+    "expertise": "JSON Schema, RESTful APIs, Data Modeling, Micro-service Integration",
+    "keyStrengths": [
+      "Simplicity and Ease of Use",
+      "High Compatibility Across Platforms",
+      "Scalable Solutions for any Project Size",
+      "Exceptional Developer Support"
+    ],
+    "competitiveAdvantages": [
+      "Reduces Data Structuring Time by 50%",
+      "Eliminates Common API Errors",
+      "Intuitive, Human-Readable Schemas"
+    ],
+    "marketGaps": [
+      "The complexity of traditional data formats.",
+      "Lack of standardization in API documentation."
+    ]
+  },
+  "archetypes": [
+    {
+      "name": "The Architect",
+      "description": "We build the foundational structures for data to flow cleanly and efficiently, just as an architect designs a building."
+    },
+    {
+      "name": "The Sage",
+      "description": "We are a trusted source of knowledge, providing educational content and best practices to help developers succeed."
+    }
+  ],
+  "targetAudience": {
+    "idealClientDescription": "Growth-oriented startups and mid-sized tech companies focused on building scalable, data-driven applications.",
+    "keyAttributes": [
+      {
+        "trait": "Values Simplicity",
+        "description": "Seeks simple, straightforward solutions to complex technical problems."
+      },
+      {
+        "trait": "Innovation-Focused",
+        "description": "Appreciates new technologies and methodologies that streamline development."
+      }
+    ],
+    "needs": [
+      {
+        "need": "Streamline API Development",
+        "description": "Needs a faster, more reliable way to build and manage their APIs without constant errors."
+      },
+      {
+        "need": "Ensure Data Integrity",
+        "description": "Needs to ensure data is consistently structured and free of errors across different platforms."
+      }
+    ],
+    "wants": [
+      {
+        "want": "Become a Market Leader",
+        "description": "Wants to be known for building high-quality, reliable software that stands out in the market."
+      },
+      {
+        "want": "Seamless Developer Experience",
+        "description": "Wants to provide a world-class experience for their own developers and partners."
+      }
+    ],
+    "demographics": {
+      "companySize": [
+        "Startups",
+        "SMBs"
+      ],
+      "industry": [
+        "SaaS",
+        "Fintech",
+        "E-commerce"
+      ],
+      "revenue": [
+        "$1M - $50M"
+      ],
+      "location": [
+        "Global"
+      ]
+    }
+  },
+  "contentStyle": {
+    "websiteCopy": "Clear, informative, and professional.",
+    "socialMedia": "Informal, engaging, and conversational with a focus on quick tips and solutions.",
+    "blogPosts": "Educational, insightful, and thought-provoking with step-by-step guides.",
+    "salesMaterials": "Persuasive, data-driven, and focused on clear outcomes and benefits."
+  },
+  "ctaPreferences": [
+    "Start your free trial",
+    "Book a demo",
+    "View documentation"
+  ],
+  "additionalNotes": "All content should use a problem-solution format, focusing on the developer's pain points and how our tools provide an elegant fix.",
+  "copyright": "© 2023 - 2025 Hello World JSON Ltd. Licensed under the MIT License."
+}
